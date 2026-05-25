@@ -21,6 +21,6 @@ Backend Developer Internship at PearlThought — working on ButlerMax hotel mana
 ![](https://github-contributor-stats.vercel.app/api?username=jay0078-gif&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=jay0078-gif&icon=0&color=0)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=jay0078-gif&color=blue&style=flat)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
