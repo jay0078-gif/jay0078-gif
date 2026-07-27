@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-Backend Developer Internship at PearlThought — working on ButlerMax hotel management SaaS (Angular, Node.js, MongoDB).<br>Full stack web projects using React, Spring Boot, or Node.js.<br>Advanced system design and microservices architecture.<br>NestJS, TypeScript, MongoDB, Angular and real-world SaaS development.<br>Java, Spring Boot, React, Node.js, REST APIs, JSP-Servlet, MySQL.<br>From Java to JavaScript — I go wherever the code takes me 🚀.
+Full stack web projects using React, Spring Boot, or Node.js.<br>Advanced system design and microservices architecture.<br>NestJS, TypeScript, MongoDB, Angular and real-world SaaS development.<br>Java, Spring Boot, React, Node.js, REST APIs, JSP-Servlet, MySQL.<br>From Java to JavaScript — I go wherever the code takes me 🚀.
 
 
 ## 🌐 Socials:
